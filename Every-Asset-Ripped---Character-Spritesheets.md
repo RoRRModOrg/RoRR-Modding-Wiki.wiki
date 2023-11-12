@@ -11,3 +11,5 @@ here are the sprites to download and use them with your program of choice.
 [Sprites.rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Sprites.rar)
 
 [Sprites (continued).rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Sprites%20(continued).rar)
+
+[Bandit.rar] (https://github.com/RoRRModOrg/RoRR-Modding-Wiki/blob/main/Media/Sprites/Bandit.rar)
