@@ -1,2 +1,13 @@
-https://github.com/RoRRModOrg/RoRR-Modding-Wiki
-download the sprites and use em with your program of choice
+
+here are the sprites to download and use them with your program of choice.
+
+
+[Acrid.rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Acrid.rar)
+
+[Artificer.rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Artificer.rar)
+
+[CSS.rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/CSS.rar)
+
+[Sprites.rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Sprites.rar)
+
+[Sprites (continued).rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Sprites%20(continued).rar)
