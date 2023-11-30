@@ -1,6 +1,6 @@
 
 here are the sprites to download and use them with your program of choice.
-
+(thank you to k king for passing me the sprites, and doodle/oodl for the items)
 
 [Acrid.rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Acrid.rar)
 
