@@ -14,4 +14,4 @@ here are the sprites to download and use them with your program of choice.
 
 [Sprites (continued).rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/raw/main/Media/Sprites/Sprites%20(continued).rar)
 
-[items.rar] (https://github.com/RoRRModOrg/RoRR-Modding-Wiki/blob/main/Media/Sprites/items.rar)
+[items.rar](https://github.com/RoRRModOrg/RoRR-Modding-Wiki/blob/main/Media/Sprites/items.rar)
